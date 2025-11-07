@@ -1,0 +1,184 @@
+@import url("https://fonts.googleapis.com/css2?family=Capriola&family=Exo+2:ital,wght@0,100..900;1,100..900&family=Merienda:wght@300..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Quattrocento+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Exo 2", sans-serif;
+}
+
+body {
+  background-color: rgba(211, 212, 212, 0.911);
+  position: relative;
+}
+
+header {
+  display: inline;
+}
+
+nav {
+  margin: auto;
+  width: 100%;
+  position: sticky;
+  top: 0;
+  background-color: rgba(5, 20, 4, 0.822);
+  height: 80px;
+  font-size: 20px;
+  font-family: "Exo 2", sans-serif;
+}
+
+nav ul {
+  display: flex;
+  justify-self: right;
+}
+nav a {
+  list-style-type: none;
+  text-decoration: none;
+  padding: 10px;
+  margin-left: 10px;
+  margin-top: -70px;
+  margin-right: 20px;
+  color: rgba(250, 234, 213, 0.774);
+}
+
+.nav-left img {
+  width: 70px;
+  height: 70px;
+  border-radius: 60px;
+  margin: 5px;
+  padding: 10px;
+}
+
+.nav-left {
+  justify-self: left;
+}
+
+#home {
+  width: 100%;
+  height: auto;
+}
+
+.layer {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.layer img {
+  width: 50%;
+  height: 400px;
+}
+
+#beranda h3 {
+  justify-self: center;
+  padding-top: 10px;
+  font-weight: bold;
+}
+
+#beranda p {
+  width: 50%;
+  text-align: justify;
+  justify-self: center;
+  margin-top: 20px;
+}
+
+#profile {
+  margin: 20px;
+}
+
+#profile h1 {
+  font-size: 30px;
+  margin-top: 10px;
+}
+
+#profile h2 {
+  justify-self: center;
+}
+
+#profile p {
+  font-size: 20px;
+  text-align: justify;
+  padding-left: 4px;
+  margin-top: 10px;
+  width: 100%;
+}
+
+.container {
+  margin-top: 20px;
+  justify-self: center;
+  background: white;
+  padding: 25px;
+  width: 50%;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  text-align: center;
+  color: #2e7d32;
+  margin-bottom: 15px;
+}
+
+label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 6px;
+  color: #1b5e20;
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 14px;
+  border-radius: 6px;
+  border: 1px solid #81c784;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+textarea {
+  height: 80px;
+  resize: none;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: #2e7d32;
+  color: white;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+}
+
+button:hover {
+  background: #1b5e20;
+}
+
+.result {
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 6px;
+  display: none;
+  background-color: #c8e6c9;
+  color: #1b5e20;
+  font-size: 14px;
+}
+
+footer {
+  font-family: "Exo 2", serif;
+  font-size: 20px;
+  font-weight: bold;
+  background-color: rgba(5, 20, 4, 0.822);
+  width: 100%;
+  text-align: center;
+  margin-top: 100px;
+  color: rgba(250, 234, 213, 0.774);
+}
+
+/* FOR MOBILE (≤ 480px) */
+@media screen and (max-width: 480px) {
+}
